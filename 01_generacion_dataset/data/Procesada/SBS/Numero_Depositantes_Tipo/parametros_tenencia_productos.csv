@@ -1,0 +1,100 @@
+﻿Fecha,Entidad,Nivel,Tipo_Deposito,Tipo_Persona,Numero_Depositantes,Total_Depositantes,Probabilidad_Tenencia
+2026-09-30,CMAC Arequipa,Entidad,Ahorro,Natural,1642489,1732368,0.9481178363950384
+2026-09-30,CMAC Arequipa,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,2816,2836,0.9929478138222849
+2026-09-30,CMAC Arequipa,Entidad,Ahorro,Otras_Juridicas,22472,22667,0.9913971853355098
+2026-09-30,CMAC Arequipa,Entidad,Plazo,Natural,129214,1732368,0.07458807828359794
+2026-09-30,CMAC Arequipa,Entidad,Plazo,Juridica_Sin_Fines_Lucro,38,2836,0.013399153737658674
+2026-09-30,CMAC Arequipa,Entidad,Plazo,Otras_Juridicas,309,22667,0.013632152468346054
+2026-09-30,CMAC Arequipa,Entidad,CTS,Natural,107898,1732368,0.06228353329084813
+2026-09-30,CMAC Arequipa,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,2836,0.0
+2026-09-30,CMAC Arequipa,Entidad,CTS,Otras_Juridicas,0,22667,0.0
+2026-09-30,CMAC Cusco,Entidad,Ahorro,Natural,693430,940102,0.7376114506723739
+2026-09-30,CMAC Cusco,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,1783,2560,0.696484375
+2026-09-30,CMAC Cusco,Entidad,Ahorro,Otras_Juridicas,4826,7566,0.6378535553793285
+2026-09-30,CMAC Cusco,Entidad,Plazo,Natural,164117,940102,0.1745736100976277
+2026-09-30,CMAC Cusco,Entidad,Plazo,Juridica_Sin_Fines_Lucro,777,2560,0.303515625
+2026-09-30,CMAC Cusco,Entidad,Plazo,Otras_Juridicas,2740,7566,0.3621464446206714
+2026-09-30,CMAC Cusco,Entidad,CTS,Natural,82555,940102,0.08781493922999845
+2026-09-30,CMAC Cusco,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,2560,0.0
+2026-09-30,CMAC Cusco,Entidad,CTS,Otras_Juridicas,0,7566,0.0
+2026-09-30,CMAC Del Santa,Entidad,Ahorro,Natural,72390,77067,0.9393125462260111
+2026-09-30,CMAC Del Santa,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,122,126,0.9682539682539683
+2026-09-30,CMAC Del Santa,Entidad,Ahorro,Otras_Juridicas,858,859,0.9988358556461001
+2026-09-30,CMAC Del Santa,Entidad,Plazo,Natural,2435,77067,0.031595884100847314
+2026-09-30,CMAC Del Santa,Entidad,Plazo,Juridica_Sin_Fines_Lucro,4,126,0.031746031746031744
+2026-09-30,CMAC Del Santa,Entidad,Plazo,Otras_Juridicas,5,859,0.005820721769499418
+2026-09-30,CMAC Del Santa,Entidad,CTS,Natural,4282,77067,0.05556204341676723
+2026-09-30,CMAC Del Santa,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,126,0.0
+2026-09-30,CMAC Del Santa,Entidad,CTS,Otras_Juridicas,0,859,0.0
+2026-09-30,CMAC Huancayo,Entidad,Ahorro,Natural,2136217,2244485,0.9517626537936319
+2026-09-30,CMAC Huancayo,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,6116,6119,0.9995097238110803
+2026-09-30,CMAC Huancayo,Entidad,Ahorro,Otras_Juridicas,20719,20736,0.9991801697530864
+2026-09-30,CMAC Huancayo,Entidad,Plazo,Natural,151714,2244485,0.06759412515565931
+2026-09-30,CMAC Huancayo,Entidad,Plazo,Juridica_Sin_Fines_Lucro,10,6119,0.0016342539630658604
+2026-09-30,CMAC Huancayo,Entidad,Plazo,Otras_Juridicas,53,20736,0.0025559413580246914
+2026-09-30,CMAC Huancayo,Entidad,CTS,Natural,136436,2244485,0.060787218448775555
+2026-09-30,CMAC Huancayo,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,6119,0.0
+2026-09-30,CMAC Huancayo,Entidad,CTS,Otras_Juridicas,0,20736,0.0
+2026-09-30,CMAC Ica,Entidad,Ahorro,Natural,166103,281366,0.5903449599454091
+2026-09-30,CMAC Ica,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,340,428,0.794392523364486
+2026-09-30,CMAC Ica,Entidad,Ahorro,Otras_Juridicas,1234,2682,0.4601043997017151
+2026-09-30,CMAC Ica,Entidad,Plazo,Natural,122654,281366,0.4359233169608268
+2026-09-30,CMAC Ica,Entidad,Plazo,Juridica_Sin_Fines_Lucro,121,428,0.2827102803738318
+2026-09-30,CMAC Ica,Entidad,Plazo,Otras_Juridicas,1497,2682,0.558165548098434
+2026-09-30,CMAC Ica,Entidad,CTS,Natural,28186,281366,0.10017557203073577
+2026-09-30,CMAC Ica,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,428,0.0
+2026-09-30,CMAC Ica,Entidad,CTS,Otras_Juridicas,0,2682,0.0
+2026-09-30,CMAC Maynas,Entidad,Ahorro,Natural,40905,109874,0.3722900777253945
+2026-09-30,CMAC Maynas,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,146,610,0.23934426229508196
+2026-09-30,CMAC Maynas,Entidad,Ahorro,Otras_Juridicas,503,1165,0.4317596566523605
+2026-09-30,CMAC Maynas,Entidad,Plazo,Natural,67595,109874,0.6152046890074084
+2026-09-30,CMAC Maynas,Entidad,Plazo,Juridica_Sin_Fines_Lucro,468,610,0.7672131147540984
+2026-09-30,CMAC Maynas,Entidad,Plazo,Otras_Juridicas,670,1165,0.575107296137339
+2026-09-30,CMAC Maynas,Entidad,CTS,Natural,13012,109874,0.11842656133389155
+2026-09-30,CMAC Maynas,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,610,0.0
+2026-09-30,CMAC Maynas,Entidad,CTS,Otras_Juridicas,0,1165,0.0
+2026-09-30,CMAC Paita,Entidad,Ahorro,Natural,43938,49341,0.8904967471271357
+2026-09-30,CMAC Paita,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,47,50,0.94
+2026-09-30,CMAC Paita,Entidad,Ahorro,Otras_Juridicas,247,249,0.9919678714859438
+2026-09-30,CMAC Paita,Entidad,Plazo,Natural,2784,49341,0.05642366389007114
+2026-09-30,CMAC Paita,Entidad,Plazo,Juridica_Sin_Fines_Lucro,3,50,0.06
+2026-09-30,CMAC Paita,Entidad,Plazo,Otras_Juridicas,2,249,0.008032128514056224
+2026-09-30,CMAC Paita,Entidad,CTS,Natural,4486,49341,0.09091830323665917
+2026-09-30,CMAC Paita,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,50,0.0
+2026-09-30,CMAC Paita,Entidad,CTS,Otras_Juridicas,0,249,0.0
+2026-09-30,CMAC Piura,Entidad,Ahorro,Natural,881383,2326137,0.3789041660056996
+2026-09-30,CMAC Piura,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,9599,14997,0.6400613456024539
+2026-09-30,CMAC Piura,Entidad,Ahorro,Otras_Juridicas,40536,87349,0.4640694226608204
+2026-09-30,CMAC Piura,Entidad,Plazo,Natural,1511599,2326137,0.6498323185607726
+2026-09-30,CMAC Piura,Entidad,Plazo,Juridica_Sin_Fines_Lucro,6212,14997,0.41421617656864707
+2026-09-30,CMAC Piura,Entidad,Plazo,Otras_Juridicas,54208,87349,0.6205909626898991
+2026-09-30,CMAC Piura,Entidad,CTS,Natural,205149,2326137,0.0881929998104153
+2026-09-30,CMAC Piura,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,14997,0.0
+2026-09-30,CMAC Piura,Entidad,CTS,Otras_Juridicas,0,87349,0.0
+2026-09-30,CMAC Tacna,Entidad,Ahorro,Natural,133826,148534,0.9009789004537682
+2026-09-30,CMAC Tacna,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,1118,1121,0.9973238180196253
+2026-09-30,CMAC Tacna,Entidad,Ahorro,Otras_Juridicas,2677,2683,0.9977636973537085
+2026-09-30,CMAC Tacna,Entidad,Plazo,Natural,10298,148534,0.06933092759906823
+2026-09-30,CMAC Tacna,Entidad,Plazo,Juridica_Sin_Fines_Lucro,13,1121,0.01159678858162355
+2026-09-30,CMAC Tacna,Entidad,Plazo,Otras_Juridicas,8,2683,0.002981736861721953
+2026-09-30,CMAC Tacna,Entidad,CTS,Natural,16638,148534,0.11201475756392476
+2026-09-30,CMAC Tacna,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,1121,0.0
+2026-09-30,CMAC Tacna,Entidad,CTS,Otras_Juridicas,0,2683,0.0
+2026-09-30,CMAC Trujillo,Entidad,Ahorro,Natural,288974,335034,0.8625214157369103
+2026-09-30,CMAC Trujillo,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,721,729,0.9890260631001372
+2026-09-30,CMAC Trujillo,Entidad,Ahorro,Otras_Juridicas,6765,6790,0.9963181148748159
+2026-09-30,CMAC Trujillo,Entidad,Plazo,Natural,40773,335034,0.12169809631261305
+2026-09-30,CMAC Trujillo,Entidad,Plazo,Juridica_Sin_Fines_Lucro,48,729,0.06584362139917696
+2026-09-30,CMAC Trujillo,Entidad,Plazo,Otras_Juridicas,916,6790,0.1349042709867452
+2026-09-30,CMAC Trujillo,Entidad,CTS,Natural,46155,335034,0.13776213757409697
+2026-09-30,CMAC Trujillo,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,729,0.0
+2026-09-30,CMAC Trujillo,Entidad,CTS,Otras_Juridicas,0,6790,0.0
+2026-09-30,CMCP Lima,Entidad,Ahorro,Natural,32145,81847,0.3927449998167312
+2026-09-30,CMCP Lima,Entidad,Ahorro,Juridica_Sin_Fines_Lucro,63,637,0.0989010989010989
+2026-09-30,CMCP Lima,Entidad,Ahorro,Otras_Juridicas,288,1164,0.24742268041237114
+2026-09-30,CMCP Lima,Entidad,Plazo,Natural,44632,81847,0.5453101518687307
+2026-09-30,CMCP Lima,Entidad,Plazo,Juridica_Sin_Fines_Lucro,574,637,0.9010989010989011
+2026-09-30,CMCP Lima,Entidad,Plazo,Otras_Juridicas,876,1164,0.7525773195876289
+2026-09-30,CMCP Lima,Entidad,CTS,Natural,5070,81847,0.0619448483145381
+2026-09-30,CMCP Lima,Entidad,CTS,Juridica_Sin_Fines_Lucro,0,637,0.0
+2026-09-30,CMCP Lima,Entidad,CTS,Otras_Juridicas,0,1164,0.0

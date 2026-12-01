@@ -1,0 +1,29 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datos originales y sintéticos
+Data_cruda/
+Data_sintetica/
+*.parquet
+
+# Archivos pesados
+*.pdf
+*.zip
+*.rar
+
+# Credenciales
+.env
+.env.*
+
+# Configuración local
+.vscode/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
